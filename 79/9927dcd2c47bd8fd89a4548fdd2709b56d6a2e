@@ -1,0 +1,14 @@
+package.json
+  h_5c96505e8b0c0d 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "799927dcd2c47bd8fd89a4548fdd2709b56d6a2e",
+  "prompts": {},
+  "humans": {
+    "h_5c96505e8b0c0d": {
+      "author": "lxfu1 <954055752@qq.com>"
+    }
+  }
+}
